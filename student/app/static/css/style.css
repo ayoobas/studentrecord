@@ -1,0 +1,15 @@
+*{
+    font-family: 'Poppins', sans-serif;
+ }
+
+ .bg-dark{
+    background-color: rgb(7 88 169) !important;
+ }
+
+ .hidden{
+    display: none;
+ }
+
+/*body{
+    background-color: red;
+}*/
